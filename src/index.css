@@ -1,0 +1,153 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-block px-6 py-3 bg-pink-500 text-white rounded-full font-medium transition-all duration-300 shadow-lg hover:bg-pink-600 hover:-translate-y-1 hover:shadow-xl;
+  }
+  
+  .btn-outline {
+    @apply bg-transparent text-pink-500 border-2 border-pink-500 hover:bg-pink-500 hover:text-white;
+  }
+  
+  .card {
+    @apply bg-white rounded-2xl p-8 shadow-lg mb-8 transition-transform duration-300 hover:-translate-y-2;
+  }
+  
+  .section {
+    @apply py-12;
+  }
+  
+  .container {
+    @apply max-w-6xl mx-auto px-8;
+  }
+}
+
+@layer utilities {
+  /* Scroll Animation Classes */
+  .animate-fade-in-up {
+    animation: fadeInUp 0.8s ease-out forwards;
+  }
+
+  /* Floating Flower Animations */
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+
+  .animate-float-delayed {
+    animation: float 6s ease-in-out infinite 2s;
+  }
+
+  .animate-float-slow {
+    animation: float 8s ease-in-out infinite 1s;
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  25% {
+    transform: translateY(-10px) rotate(2deg);
+  }
+  50% {
+    transform: translateY(-5px) rotate(-1deg);
+  }
+  75% {
+    transform: translateY(-15px) rotate(1deg);
+  }
+}
+
+/* Floating Flower Animations - Enhanced */
+.floating-flower {
+  animation: simpleFloat 10s linear infinite;
+  will-change: transform, opacity;
+  z-index: 5;
+  position: absolute;
+  pointer-events: none;
+}
+
+.floating-flower:nth-child(odd) {
+  animation: simpleFloat 12s linear infinite;
+}
+
+.floating-flower:nth-child(3n) {
+  animation: simpleFloat 8s linear infinite;
+}
+
+.floating-flower:nth-child(5n) {
+  animation: simpleFloat 15s linear infinite;
+}
+
+@keyframes simpleFloat {
+  0% {
+    transform: translateY(-200px) rotate(0deg) scale(0.8);
+    opacity: 0;
+  }
+  5% {
+    opacity: 1;
+    transform: translateY(-180px) rotate(10deg) scale(1);
+  }
+  15% {
+    transform: translateY(-100px) rotate(45deg) scale(1.1);
+  }
+  50% {
+    transform: translateY(50vh) rotate(180deg) scale(0.9);
+  }
+  85% {
+    transform: translateY(80vh) rotate(300deg) scale(1.05);
+  }
+  95% {
+    opacity: 1;
+    transform: translateY(90vh) rotate(350deg) scale(0.95);
+  }
+  100% {
+    transform: translateY(calc(100vh + 200px)) rotate(360deg) scale(0.8);
+    opacity: 0;
+  }
+}
+
+/* Ensure flowers appear above content */
+.floating-flowers-container {
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* Additional flower animation variations */
+.floating-flower:nth-child(2n) {
+  animation-delay: -2s;
+}
+
+.floating-flower:nth-child(4n) {
+  animation-delay: -5s;
+}
+
+.floating-flower:nth-child(7n) {
+  animation-delay: -8s;
+}
+
+/* Ensure flowers don't interfere with interactive elements */
+.floating-flower {
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+}
