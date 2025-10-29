@@ -40,28 +40,84 @@ const AwardsPage = () => {
           <div className="space-y-8">
             {[
               {
-                title: "Best Paper Presentation Award",
-                organization: "Innosphere High School Research and Innovation Conference 2025",
-                year: "2025",
-                category: "Research Excellence",
-                description: "Awarded for outstanding presentation of maternal and child health service utilization research at Anganwadi Centres in rural Tamil Nadu.",
-                impact: "Presented cross-sectional study findings on 102 participants, highlighting critical gaps in behavior-dependent health services and barriers to ICDS effectiveness."
-              },
-              {
                 title: "Leadership Excellence in Community Service",
                 organization: "Imayam Charitable Trust",
                 year: "2025",
                 category: "Community Leadership",
-                description: "Recognized for founding and leading Imayam Charitable Trust, establishing 270+ health camps and 22 cervical cancer vaccination drives.",
-                impact: "Reached 5,000+ rural beneficiaries and partnered with 70 local primary health care centres across Tamil Nadu."
+                description: "Recognized for founding and leading the trust; organized 270+ health camps and 22 cervical cancer vaccination drives.",
+                impact: "Benefited 5,000+ rural residents through direct services and partnerships with local health centres."
               },
               {
                 title: "Environmental Conservation Leadership",
                 organization: "One Tree Per Week Initiative",
-                year: "2022-2024",
+                year: "2022–2024",
                 category: "Environmental Impact",
-                description: "Recognized for leading flagship reforestation project that planted 1,750+ native saplings in degraded soil regions of Pallapalayam.",
-                impact: "Conducted comprehensive soil health assessments and introduced simulation-based growth planning for ecosystem recovery optimization."
+                description: "Led reforestation efforts that planted 1,750+ native saplings and coordinated volunteer planting events across degraded lands.",
+                impact: "Performed soil health assessments and implemented planting strategies to optimize ecosystem recovery."
+              },
+              {
+                title: "Social Science Research Award — 2nd Place",
+                organization: "InnoSphere & Sigma Xi (InnoSphere 2025)",
+                year: "Sep 2025",
+                category: "Research Recognition",
+                description: "Received 2nd Prize for an outstanding research presentation in Social Science at InnoSphere 2025, an international platform for high school research.",
+                impact: "Work showcased innovative methodology and contributed to interdisciplinary discussion among international student researchers."
+              },
+              {
+                title: "Award for Academic Excellence — IBDP (42/45)",
+                organization: "The Indian Public School",
+                year: "Jan 2025",
+                category: "Academic",
+                description: "Scored 42/45 in the IBDP, ranked 2 out of 60 in the cohort.",
+                impact: "Recognized as a top academic performer in a rigorous international curriculum."
+              },
+              {
+                title: "Star Achiever Award — IGCSE (Top 4/200)",
+                organization: "The Indian Public School",
+                year: "Jan 2022",
+                category: "Academic",
+                description: "Awarded Star Achiever for ranking among the top 4 out of 200 students in the IGCSE examinations.",
+                impact: "Acknowledged strong subject mastery and consistent academic performance at the secondary level."
+              },
+              {
+                title: "Model United Nations & Debate Awards",
+                organization: "SIMUN & IMUN Conferences",
+                year: "2022–2024",
+                category: "Public Speaking / Diplomacy",
+                description: "Multiple recognitions including Delegate Award (WHO Committee, SIMUN 2022 & 2023), Vice Chair Award (WHO Committee, 2024), IMUN Online 2nd Best Delegate (Conference 197.0) and Outstanding Delegate (Conference 196.0).",
+                impact: "Developed negotiation, public speaking and research skills across regional and international MUN platforms."
+              },
+              {
+                title: "Science Olympiad Foundation Awards",
+                organization: "SOF (IGKO / NSO / IMO / ISO)",
+                year: "Multiple",
+                category: "STEM Competitions",
+                description: "Honours include IGKO Gold (International Rank 8, Zonal 2, State 1), Science Olympiad Silver (Zonal 2, Class 1), NSO Silver (State Rank 2 of ~40,000), IMO Silver (Zonal 2) and ISO Class Rank 1.",
+                impact: "Consistent high performance in national and international STEM olympiads across multiple years."
+              },
+              {
+                title: "SilverZone Olympiad Foundation Awards",
+                organization: "SilverZone",
+                year: "Multiple",
+                category: "Academic Competitions",
+                description: "Achievements include Smart Kid GK Olympiad (State & Class Rank 1), IOEL (State Ranks 5 & 9 across levels), ISO (State Rank 11) and ISSO (State Rank 25, qualified for Level 2).",
+                impact: "Demonstrated broad excellence in general knowledge, English, science and social studies Olympiads."
+              },
+              {
+                title: "India Science Quiz — 2nd Rank",
+                organization: "Vigyan Prasar & MyGov",
+                year: "2023",
+                category: "National Quiz",
+                description: "Ranked 2nd among ~5,000 participants in the India Science Quiz, a nationwide competition promoting science knowledge and innovation.",
+                impact: "Recognized for strong breadth of scientific knowledge at a national level."
+              },
+              {
+                title: "Service Excellence Award",
+                organization: "Annai Hospital, Coimbatore",
+                year: "2023–2024",
+                category: "Healthcare Service",
+                description: "Awarded for leading intern coordination and supporting care for 30+ postpartum patients, including conducting mental health screenings and follow-up care.",
+                impact: "Improved patient support and intern workflow in postpartum care settings."
               }
             ].map((award, index) => (
               <div key={index} className="bg-white rounded-2xl shadow-lg overflow-hidden hover:-translate-y-2 transition-transform duration-300 border-l-4 border-pink-500">

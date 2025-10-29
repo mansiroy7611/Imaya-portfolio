@@ -40,18 +40,44 @@ const LORPage = () => {
           <div className="space-y-8">
             {[
               {
-                author: "Dr. [Supervisor Name]",
-                title: "Senior OB-GYN",
-                organization: "Annaii Hospital",
-                relationship: "Clinical Internship Supervisor",
-                excerpt: "I have had the privilege of supervising Imaya during their clinical internship in our Department of Obstetrics and Gynecology. Their exceptional dedication to patient care, clinical acumen, and leadership abilities make them an outstanding candidate for any healthcare program..."
+                author: "Dr. K.S. Maheshwari",
+                title: "Chief Medical Officer",
+                organization: "Annai Hospital",
+                relationship: "Endorser — Clinical Leadership",
+                excerpt: "Recognizes leadership in maternal and mental health initiatives.",
+                date: "2023"
               },
               {
-                author: "Dr. [Research Director]",
-                title: "Research Director",
+                author: "Mr. Gowrishankar",
+                title: "Assistant Professor & NSS Programme Officer",
+                organization: "RVS College of Engineering and Technology",
+                relationship: "Endorser — Environmental Research",
+                excerpt: "Highlights field research integrating environmental sustainability, estrogen simulation studies, and large-scale plantation strategies under the One Tree Per Week project.",
+                date: "2024"
+              },
+              {
+                author: "Kavi Jayavarthanavelu",
+                title: "Co-Founder",
                 organization: "EOS Initiative",
-                relationship: "Research & Development Supervisor",
-                excerpt: "As Imaya's supervisor in our Research and Development team, I have witnessed their exceptional technical writing skills, educational innovation, and commitment to making STEM accessible to underserved communities..."
+                relationship: "Endorser — Applied Health Innovation",
+                excerpt: "Commends authorship of AI-health research guides and creation of internal tools improving access and efficiency in digital healthcare systems.",
+                date: "2025"
+              },
+              {
+                author: "Mrs. Mythili Nandakumar",
+                title: "Vice President – Academy and Operations",
+                organization: "EKAM Foundation",
+                relationship: "Endorser — Maternal Health Technology",
+                excerpt: "Highlights leadership in developing the MaaSuvidha app to enhance pre- and postnatal healthcare delivery and empower rural women through accessible digital support systems.",
+                date: "2025"
+              },
+              {
+                author: "Programme Coordinators",
+                title: "Internship Supervisor",
+                organization: "Tribes for Good & Kshamata",
+                relationship: "Endorsers — Community Wellness",
+                excerpt: "Acknowledges leadership in community outreach, fundraising for underprivileged groups, and designing Poetic Therapy sessions promoting emotional healing.",
+                date: "2024"
               }
             ].map((letter, index) => (
               <div key={index} className="bg-white rounded-2xl shadow-lg overflow-hidden hover:-translate-y-2 transition-transform duration-300">
